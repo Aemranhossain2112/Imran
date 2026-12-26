@@ -1,0 +1,6 @@
+{
+  "name": "Web App",
+  "description": "Android WebView shell for opening, navigating, and managing the configured web app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
